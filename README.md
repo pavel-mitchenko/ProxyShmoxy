@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="/logo.png" alt="ProxyShmoxy Logo" width="200"/>
+</p>
+
 # ProxyShmoxy
 
 **ProxyShmoxy** is a lightweight and transparent solution for proxying traffic from specific hosts through your own server. It does not interfere with VPNs or other proxy services on your PC. It consists of two applications: **ProxyShmoxy.Agent** and **ProxyShmoxy.Server**.
