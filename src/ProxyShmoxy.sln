@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34525.116
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{1C1BE8A1-52B9-4011-A80E-707B46DED684}"
+	ProjectSection(SolutionItems) = preProject
+		..\.gitignore = ..\.gitignore
+		..\README.md = ..\README.md
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ProxyShmoxy.Agent", "ProxyShmoxy.Agent\ProxyShmoxy.Agent.csproj", "{FEDA72A2-9F39-46AA-A8AB-43AD0C9409EA}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ProxyShmoxy.Common", "ProxyShmoxy.Common\ProxyShmoxy.Common.csproj", "{2613BC7F-A04C-46F1-806B-88CD94DE1126}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ProxyShmoxy.Server", "ProxyShmoxy.Server\ProxyShmoxy.Server.csproj", "{DCECA4E5-6521-43E3-B761-FAD8432871EF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FEDA72A2-9F39-46AA-A8AB-43AD0C9409EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FEDA72A2-9F39-46AA-A8AB-43AD0C9409EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FEDA72A2-9F39-46AA-A8AB-43AD0C9409EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FEDA72A2-9F39-46AA-A8AB-43AD0C9409EA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2613BC7F-A04C-46F1-806B-88CD94DE1126}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2613BC7F-A04C-46F1-806B-88CD94DE1126}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2613BC7F-A04C-46F1-806B-88CD94DE1126}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2613BC7F-A04C-46F1-806B-88CD94DE1126}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DCECA4E5-6521-43E3-B761-FAD8432871EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCECA4E5-6521-43E3-B761-FAD8432871EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCECA4E5-6521-43E3-B761-FAD8432871EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCECA4E5-6521-43E3-B761-FAD8432871EF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F6778CA6-E1E8-4723-99A8-ABC38F9A35EC}
+	EndGlobalSection
+EndGlobal
