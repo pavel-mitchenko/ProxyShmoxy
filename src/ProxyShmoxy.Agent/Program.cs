@@ -34,6 +34,8 @@ namespace ProxyShmoxy.Agent
             var HostsToProxy = Configuration.GetSection("HostsToProxy").Get<IReadOnlyList<string>>() ??
                 throw new ArgumentNullException("HostsToProxy", "Invalid configuration");
 
+            HostsToProxy = HostsToProxy.Distinct().Order().ToArray();
+
             if (HostsToProxy.Count > 200)
             {
                 throw new Exception($"The max number of hosts is {MaxNumberOfHosts}");
